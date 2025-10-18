@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SANG PRABU Service: Solusi Perbaikan Rumah Profesional</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <style>
+        /* ================================================= */
+        /* === BAGIAN CSS UNTUK TAMPILAN ELEGAN & ESTETIK === */
+        /* ================================================= */
+        :root {
+            --primary-color: #007bff; /* Biru Profesional */
+            --accent-color: #28a745;  /* Hijau untuk Aksi (WA) */
+            --text-dark: #333;
+            --text-light: #f4f4f4;
+            --bg-light: #ffffff;
+            --bg-dark: #222;
+            --font-main: 'Poppins', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-main);
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: #f8f9fa; /* Latar belakang sangat terang */
+        }
+
+        /* Hero Section (Background Image) */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('background_perbaikan_listrik.jpg') no-repeat center center/cover;
+            color: var(--text-light);
+            padding: 100px 20px;
+            text-align: center;
+            min-height: 450px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            /* Pastikan Anda mengganti 'background_perbaikan_listrik.jpg' dengan URL atau nama file foto Anda */
+        }
+
+        .hero h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        /* Tombol Aksi (CTA) WhatsApp */
+        .cta-button {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: 600;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+            box-shadow: 0 4px 10px rgba(40, 167, 69, 0.5);
+            animation: pulse 2s infinite;
+        }
+
+        .cta-button:hover {
+            background-color: #1e7e34;
+            transform: translateY(-2px);
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(40, 167, 69, 0.4); }
+            70% { box-shadow: 0 0 0 20px rgba(40, 167, 69, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(40, 167, 69, 0); }
+        }
+
+        /* Section Styling Umum */
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 2em;
+            margin-bottom: 40px;
+            color: var(--primary-color);
+            position: relative;
+        }
+        
+        section h2::after {
+            content: '';
+            width: 50px;
+            height: 3px;
+            background-color: var(--accent-color);
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Layanan Grid */
+        .layanan-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .layanan-item {
+            background: var(--bg-light);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .layanan-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .layanan-item i {
+            font-size: 2.5em;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        .layanan-item h3 {
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        /* ================================================= */
+        /* === CSS BARU: BAGIAN TIM KAMI / FOTO PEKERJA === */
+        /* ================================================= */
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .team-member {
+            background: var(--bg-light);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .team-member:hover {
+            transform: scale(1.05);
+        }
+
+        .team-member img {
+            width: 100%;
+            height: 250px; /* Tinggi foto seragam */
+            object-fit: cover; /* Memastikan foto terpotong rapi tanpa merusak aspek rasio */
+            display: block;
+        }
+
+        .team-info {
+            padding: 15px;
+        }
+
+        .team-info h4 {
+            font-weight: 700;
+            margin-bottom: 5px;
+            color: var(--primary-color);
+        }
+
+        .team-info p {
+            font-size: 0.9em;
+            color: #6c757d;
+        }
+
+        /* Alamat dan Kontak */
+        #kontak {
+            background-color: #e9ecef;
+        }
+
+        .info-kontak p {
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        .info-kontak i {
+            color: var(--primary-color);
+            margin-right: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            padding: 30px 20px;
+            text-align: center;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero" id="home">
+        <h1 class="animate-in">SANG PRABU Service</h1>
+        <p>Solusi **Profesional** untuk Semua Masalah Perbaikan Rumah Anda di Jakarta Timur.</p>
+        <a href="https://wa.me/6289512147688?text=Halo%20Prabu%20Service,%20Saya%20membutuhkan%20jasa%20perbaikan%20rumah." class="cta-button" target="_blank">
+            <i class="fab fa-whatsapp"></i> HUBUNGI KAMI SEKARANG!
+        </a>
+    </header>
+
+    <section id="layanan">
+        <h2>Layanan Andal Kami</h2>
+        <div class="layanan-grid">
+
+            <div class="layanan-item">
+                <i class="fas fa-bolt"></i>
+                <h3>Masalah Kelistrikan</h3>
+                <p>Instalasi, perbaikan korsleting, tambah daya, stop kontak rusak, dan semua urusan kelistrikan rumah Anda.</p>
+            </div>
+
+            <div class="layanan-item">
+                <i class="fas fa-umbrella"></i>
+                <h3>Perbaikan Kebocoran Rumah</h3>
+                <p>Mengatasi rembesan air, perbaikan atap bocor, dinding lembap, dan waterproofing profesional.</p>
+            </div>
+
+            <div class="layanan-item">
+                <i class="fas fa-faucet"></i>
+                <h3>Mesin Air & Pipa Mampet</h3>
+                <p>Service mesin pompa air mati/berisik, perbaikan instalasi pipa bocor, dan mengatasi saluran air mampet.</p>
+            </div>
+
+            <div class="layanan-item">
+                <i class="fas fa-tools"></i>
+                <h3>Perbaikan Rumah Umum</h3>
+                <p>Pengecatan ulang, pemasangan keramik, perbaikan kusen, dan renovasi minor lainnya.</p>
+            </div>
+            
+            <div class="layanan-item">
+                <i class="fas fa-city"></i>
+                <h3>Solusi Masalah Perumahan</h3>
+                <p>Penanganan masalah drainase kompleks, perbaikan fasilitas umum perumahan, dan perawatan berkala.</p>
+            </div>
+
+        </div>
+    </section>
+    
+    <section id="tim-kami" style="background-color: var(--bg-light);">
+        <h2>💪 Tim Tukang Profesional Kami</h2>
+        <p style="max-width: 800px; margin: 0 auto 30px;">Setiap pekerjaan ditangani oleh teknisi yang **terlatih, berpengalaman**, dan bersertifikasi untuk memastikan hasil yang berkualitas dan aman.</p>
+        
+        <div class="team-grid">
+            
+            <div class="team-member">
+                <img src="foto_tukang_listrik.jpg" alt="Foto Tukang Listrik">
+                <div class="team-info">
+                    <h4>Bpk. Bima</h4>
+                    <p>Spesialis Kelistrikan</p>
+                </div>
+            </div>
+
+            <div class="team-member">
+                <img src="foto_tukang_atap.jpg" alt="Foto Tukang Atap">
+                <div class="team-info">
+                    <h4>Pak Roni</h4>
+                    <p>Ahli Kebocoran & Atap</p>
+                </div>
+            </div>
+
+            <div class="team-member">
+                <img src="foto_tukang_pipa.jpg" alt="Foto Tukang Pipa">
+                <div class="team-info">
+                    <h4>Mas Anton</h4>
+                    <p>Teknisi Plumbing & Pompa Air</p>
+                </div>
+            </div>
+            
+            <div class="team-member">
+                <img src="foto_tukang_umum.jpg" alt="Foto Tukang Umum">
+                <div class="team-info">
+                    <h4>Kang Dede</h4>
+                    <p>Tukang Renovasi Umum</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    
+    <section id="tentang" style="background-color: #f4f4f4;">
+        <h2>Mengapa Memilih Kami?</h2>
+        <p style="max-width: 800px; margin: 0 auto 30px;">**SANG PRABU Service** didirikan dengan komitmen untuk memberikan solusi perbaikan yang **jujur, cepat, dan bergaransi**. Kami memastikan rumah Anda kembali nyaman dan aman.</p>
+        
+        <div class="layanan-grid" style="gap: 15px;">
+            <p><i class="fas fa-check-circle" style="color: var(--accent-color);"></i> Teknisi Berpengalaman</p>
+            <p><i class="fas fa-check-circle" style="color: var(--accent-color);"></i> Harga Transparan</p>
+            <p><i class="fas fa-check-circle" style="color: var(--accent-color);"></i> Panggilan Darurat Siap</p>
+        </div>
+    </section>
+
+    <section id="kontak">
+        <h2>Kontak Kami</h2>
+        <div class="info-kontak">
+            
+            <p>
+                <i class="fab fa-whatsapp"></i> **WhatsApp (Panggilan Cepat):** <a href="https://wa.me/6289512147688" target="_blank" style="color: var(--primary-color); font-weight: 600;">089512147688</a>
+            </p>
+            
+            <p>
+                <i class="fas fa-map-marker-alt"></i> **Alamat Workshop:**<br>
+                Jln Cibubur 1 gang mushola rt004/001 no.29<br>
+                Kelurahan Cibubur, Kecamatan Ciracas<br>
+                Jakarta Timur, 13720
+            </p>
+            
+            <p style="margin-top: 30px;">
+                <a href="https://maps.google.com/?q=Jln+Cibubur+1+gang+mushola+rt004%2F001+no.29" target="_blank" class="cta-button" style="background-color: var(--primary-color);">
+                    <i class="fas fa-map"></i> Lihat di Peta
+                </a>
+            </p>
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>SANG PRABU Service © 2025 | Solusi Andal Perbaikan Rumah Anda.</p>
+    </footer>
+
+    <script>
+        // JS Sederhana: Mengaktifkan animasi atau navigasi
+        
+        // Contoh: Membuat header berubah warna saat di-scroll (untuk profesionalisme)
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('.hero');
+            if (window.scrollY > 50) {
+                // Di sini Anda bisa menambahkan kelas CSS untuk efek lain jika diinginkan
+                // Misalnya: header.classList.add('scrolled');
+            } else {
+                // Misalnya: header.classList.remove('scrolled');
+            }
+        });
+        
+        // Catatan: Untuk website sederhana ini, JS tidak wajib, 
+        // namun bisa ditambahkan untuk interaksi yang lebih menarik.
+    </script>
+</body>
+</html>
